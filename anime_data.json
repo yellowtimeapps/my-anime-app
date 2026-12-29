@@ -1,0 +1,19 @@
+{
+  "animes": [
+    {
+      "title": "هجوم العمالقة",
+      "story": "تدور القصة حول صراع البشرية للبقاء ضد العمالقة.",
+      "episodes": [
+        { "epName": "الحلقة 1", "url": "https://google.com" },
+        { "epName": "الحلقة 2", "url": "https://youtube.com" }
+      ]
+    },
+    {
+      "title": "ناروتو شيبودن",
+      "story": "رحلة ناروتو ليصبح الهوكاجي وينقذ صديقه.",
+      "episodes": [
+        { "epName": "الحلقة 1", "url": "https://google.com" }
+      ]
+    }
+  ]
+}
