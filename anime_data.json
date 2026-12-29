@@ -6,7 +6,8 @@
       "episodes": [
         { "epName": "الحلقة 1", "url": "https://google.com" },
         { "epName": "الحلقة 2", "url": "https://youtube.com" },
-        { "epName": "الحلقة 3", "url": "https://youtube.com" }
+        { "epName": "الحلقة 3", "url": "https://youtube.com" },
+        { "epName": "الحلقة 4", "url": "https://youtube.com" }
       ]
     },
     {
