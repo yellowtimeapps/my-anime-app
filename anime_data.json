@@ -1,25 +1,21 @@
+
 {
   "animes": [
     {
+      "mal_id": 16498,
       "title": "Attack on Titan",
       "story": "تدور القصة حول صراع البشرية للبقاء داخل الأسوار ضد العمالقة.",
       "episodes": [
-        { "epName": "الحلقة 1", "url": "https://pixeldrain.com/api/file/4T3PftWB" },
+        { "epName": "الحلقة 1", "url": "https://google.com" },
         { "epName": "الحلقة 2", "url": "https://youtube.com" }
       ]
     },
     {
+      "mal_id": 1735,
       "title": "Naruto Shippuden",
       "story": "رحلة ناروتو ليصبح الهوكاجي وينقذ صديقه ساسكي.",
       "episodes": [
         { "epName": "الحلقة 1", "url": "https://google.com" }
-      ]
-    },
-    {
-      "title": "Kimetsu No Yaiba",
-      "story": "رحلة تانجيرو ليصبح صائد شياطين وينتقم لعائلته ويعيد أخته نيزوكو إلى طبيعتها البشرية.",
-      "episodes": [
-        { "epName": "الحلقة 1", "url": "https://example.com" }
       ]
     }
   ]
