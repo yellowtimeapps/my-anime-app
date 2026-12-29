@@ -11,6 +11,10 @@
     {
       "title": "Kimetsu no Yaiba",
       "story": "لا توجد بيانات",
+      "episodes": [
+        { "epName": "الحلقة 1", "url": "https://pixeldrain.com/api/file/4T3PftWB" },
+        { "epName": "الحلقة 2", "url": "https://youtube.com" }
+      ]
     },
     {
       "title": "Naruto Shippuden",
