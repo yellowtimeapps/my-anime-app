@@ -93,8 +93,34 @@
       "title": "Demon Slayer: Kimetsu no Yaiba",
       "story": "بعد مذبحة عائلته وتحول أخته لشيطانة، ينضم تانجيرو لفيلق صائدي الشياطين لإنقاذها (ملاحظة:يرجى جعلADM المتصفح الأساسي).",
       "episodes": [
-         { "epName": "الحلقة 1", "url": "https://pixeldrain.com/api/file/J4kxXwYY" },
-         { "epName": "الحلقة 2", "url": "https://example.com" }
+  { "epName": "الحلقة 1", "url": "https://pixeldrain.com/api/file/J4kxXwYY" },
+  { "epName": "الحلقة 2", "url": "https://example.com" },
+  { "epName": "الحلقة 3", "url": "https://example.com" },
+  { "epName": "الحلقة 4", "url": "https://example.com" },
+  { "epName": "الحلقة 5", "url": "https://example.com" },
+  { "epName": "الحلقة 6", "url": "https://example.com" },
+  { "epName": "الحلقة 7", "url": "https://example.com" },
+  { "epName": "الحلقة 8", "url": "https://example.com" },
+  { "epName": "الحلقة 9", "url": "https://example.com" },
+  { "epName": "الحلقة 10", "url": "https://example.com" },
+  { "epName": "الحلقة 11", "url": "https://example.com" },
+  { "epName": "الحلقة 12", "url": "https://example.com" },
+  { "epName": "الحلقة 13", "url": "https://example.com" },
+  { "epName": "الحلقة 14", "url": "https://example.com" },
+  { "epName": "الحلقة 15", "url": "https://example.com" },
+  { "epName": "الحلقة 16", "url": "https://example.com" },
+  { "epName": "الحلقة 17", "url": "https://example.com" },
+  { "epName": "الحلقة 18", "url": "https://example.com" },
+  { "epName": "الحلقة 19", "url": "https://example.com" },
+  { "epName": "الحلقة 20", "url": "https://example.com" },
+  { "epName": "الحلقة 21", "url": "https://example.com" },
+  { "epName": "الحلقة 22", "url": "https://example.com" },
+  { "epName": "الحلقة 23", "url": "https://example.com" },
+  { "epName": "الحلقة 24", "url": "https://example.com" },
+  { "epName": "الحلقة 25", "url": "https://example.com" },
+  { "epName": "الحلقة 26", "url": "https://example.com" }
+]
+
       ]
     },
     {
