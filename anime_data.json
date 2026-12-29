@@ -93,34 +93,32 @@
       "title": "Demon Slayer: Kimetsu no Yaiba",
       "story": "بعد مذبحة عائلته وتحول أخته لشيطانة، ينضم تانجيرو لفيلق صائدي الشياطين لإنقاذها (ملاحظة:يرجى جعلADM المتصفح الأساسي).",
       "episodes": [
-  { "epName": "الحلقة 1", "url": "https://pixeldrain.com/api/file/J4kxXwYY" },
-  { "epName": "الحلقة 2", "url": "https://example.com" },
-  { "epName": "الحلقة 3", "url": "https://example.com" },
-  { "epName": "الحلقة 4", "url": "https://example.com" },
-  { "epName": "الحلقة 5", "url": "https://example.com" },
-  { "epName": "الحلقة 6", "url": "https://example.com" },
-  { "epName": "الحلقة 7", "url": "https://example.com" },
-  { "epName": "الحلقة 8", "url": "https://example.com" },
-  { "epName": "الحلقة 9", "url": "https://example.com" },
-  { "epName": "الحلقة 10", "url": "https://example.com" },
-  { "epName": "الحلقة 11", "url": "https://example.com" },
-  { "epName": "الحلقة 12", "url": "https://example.com" },
-  { "epName": "الحلقة 13", "url": "https://example.com" },
-  { "epName": "الحلقة 14", "url": "https://example.com" },
-  { "epName": "الحلقة 15", "url": "https://example.com" },
-  { "epName": "الحلقة 16", "url": "https://example.com" },
-  { "epName": "الحلقة 17", "url": "https://example.com" },
-  { "epName": "الحلقة 18", "url": "https://example.com" },
-  { "epName": "الحلقة 19", "url": "https://example.com" },
-  { "epName": "الحلقة 20", "url": "https://example.com" },
-  { "epName": "الحلقة 21", "url": "https://example.com" },
-  { "epName": "الحلقة 22", "url": "https://example.com" },
-  { "epName": "الحلقة 23", "url": "https://example.com" },
-  { "epName": "الحلقة 24", "url": "https://example.com" },
-  { "epName": "الحلقة 25", "url": "https://example.com" },
-  { "epName": "الحلقة 26", "url": "https://example.com" }
-]
-
+        { "epName": "الحلقة 1", "url": "https://pixeldrain.com/api/file/J4kxXwYY" },
+        { "epName": "الحلقة 2", "url": "https://example.com" },
+        { "epName": "الحلقة 3", "url": "https://example.com" },
+        { "epName": "الحلقة 4", "url": "https://example.com" },
+        { "epName": "الحلقة 5", "url": "https://example.com" },
+        { "epName": "الحلقة 6", "url": "https://example.com" },
+        { "epName": "الحلقة 7", "url": "https://example.com" },
+        { "epName": "الحلقة 8", "url": "https://example.com" },
+        { "epName": "الحلقة 9", "url": "https://example.com" },
+        { "epName": "الحلقة 10", "url": "https://example.com" },
+        { "epName": "الحلقة 11", "url": "https://example.com" },
+        { "epName": "الحلقة 12", "url": "https://example.com" },
+        { "epName": "الحلقة 13", "url": "https://example.com" },
+        { "epName": "الحلقة 14", "url": "https://example.com" },
+        { "epName": "الحلقة 15", "url": "https://example.com" },
+        { "epName": "الحلقة 16", "url": "https://example.com" },
+        { "epName": "الحلقة 17", "url": "https://example.com" },
+        { "epName": "الحلقة 18", "url": "https://example.com" },
+        { "epName": "الحلقة 19", "url": "https://example.com" },
+        { "epName": "الحلقة 20", "url": "https://example.com" },
+        { "epName": "الحلقة 21", "url": "https://example.com" },
+        { "epName": "الحلقة 22", "url": "https://example.com" },
+        { "epName": "الحلقة 23", "url": "https://example.com" },
+        { "epName": "الحلقة 24", "url": "https://example.com" },
+        { "epName": "الحلقة 25", "url": "https://example.com" },
+        { "epName": "الحلقة 26", "url": "https://example.com" }
       ]
     },
     {
@@ -331,101 +329,101 @@
         { "epName": "الحلقة 1", "url": "https://google.com" }
       ]
     },
-{
-"mal_id": 38691,
-"title": "Dr. Stone",
-"story": "بعد تحجر البشرية لآلاف السنين، يستيقظ عبقري شاب ليُعيد بناء الحضارة بقوة العلم.",
-"episodes": [
-{ "epName": "الحلقة 1", "url": "https://google.com" }
-]
-},
-{
-"mal_id": 37779,
-"title": "The Promised Neverland",
-"story": "يكتشف أطفال دار أيتام مثالية حقيقة مروعة عن مصيرهم فيخططون للهروب الذكي.",
-"episodes": [
-{ "epName": "الحلقة 1", "url": "https://google.com" }
-]
-},
-{
-"mal_id": 31043,
-"title": "Erased",
-"story": "يعود شاب بالزمن 18 عاماً إلى طفولته لمنع سلسلة جرائم اختطاف وقتل.",
-"episodes": [
-{ "epName": "الحلقة 1", "url": "https://google.com" }
-]
-},
-{
-"mal_id": 33352,
-"title": "Violet Evergarden",
-"story": "جندية سابقة بلا مشاعر تعمل ككاتبة رسائل لتفهم معنى كلمات قائدها الأخيرة.",
-"episodes": [
-{ "epName": "الحلقة 1", "url": "https://google.com" }
-]
-},
-{
-"mal_id": 32281,
-"title": "Your Name (Kimi no Na wa)",
-"story": "فتى من طوكيو وفتاة من الريف يتبادلان الأجساد بشكل غامض ويحاولان الالتقاء عبر الزمن (ملاحظة : يرجي جعل ADM هو المتصفح الاساسي).",
-"episodes": [
-{ "epName": "مشاهدة الفيلم", "url": "https://pixeldrain.com/u/mGxskFHP" }
-]
-},
-{
-"mal_id": 28851,
-"title": "A Silent Voice",
-"story": "شاب متنمر سابق يحاول التكفير عن ذنبه وطلب السماح من فتاة صماء آذاها في الطفولة.",
-"episodes": [
-{ "epName": "مشاهدة الفيلم", "url": "https://google.com" }
-]
-},
-{
-"mal_id": 50265,
-"title": "Spy x Family",
-"story": "جاسوس سري يشكل عائلة مزيفة لإتمام مهمة، دون أن يعلم أن زوجته قاتلة وابنته تقرأ الأفكار.",
-"episodes": [
-{ "epName": "الحلقة 1", "url": "https://google.com" }
-]
-},
-{
-"mal_id": 37999,
-"title": "Kaguya-sama: Love is War",
-"story": "طالبان عبقريان في مجلس الطلبة يخوضان معارك نفسية ذكية لإجبار الآخر على الاعتراف بحبه.",
-"episodes": [
-{ "epName": "الحلقة 1", "url": "https://google.com" }
-]
-},
-{
-"mal_id": 52034,
-"title": "Oshi no Ko",
-"story": "طبيب ومعجبة يولدان من جديد كطفلين لنجمة بوب شهيرة ويكشفان الوجه المظلم لعالم الشهرة.",
-"episodes": [
-{ "epName": "الحلقة 1", "url": "https://google.com" }
-]
-},
-{
-"mal_id": 35507,
-"title": "Classroom of the Elite",
-"story": "في ثانوية نخبوية تعتمد على الجدارة، يخفي طالب غامض ذكاءه الخارق في أضعف فصل.",
-"episodes": [
-{ "epName": "الحلقة 1", "url": "https://google.com" }
-]
-},
-{
-"mal_id": 29803,
-"title": "Overlord",
-"story": "يعلق لاعب داخل لعبة تقمص أدوار بهيئة هيكل عظمي حاكم ويقرر استكشاف العالم الجديد.",
-"episodes": [
-{ "epName": "الحلقة 1", "url": "https://google.com" }
-]
-},
-{
-"mal_id": 42249,
-"title": "Tokyo Revengers",
-"story": "شاب يعود بالزمن 12 عاماً إلى أيام المدرسة لإنقاذ حبيبته السابقة من عصابة خطيرة.",
-"episodes": [
-{ "epName": "الحلقة 1", "url": "https://google.com" }
-]
-}
-]
+    {
+      "mal_id": 38691,
+      "title": "Dr. Stone",
+      "story": "بعد تحجر البشرية لآلاف السنين، يستيقظ عبقري شاب ليُعيد بناء الحضارة بقوة العلم.",
+      "episodes": [
+        { "epName": "الحلقة 1", "url": "https://google.com" }
+      ]
+    },
+    {
+      "mal_id": 37779,
+      "title": "The Promised Neverland",
+      "story": "يكتشف أطفال دار أيتام مثالية حقيقة مروعة عن مصيرهم فيخططون للهروب الذكي.",
+      "episodes": [
+        { "epName": "الحلقة 1", "url": "https://google.com" }
+      ]
+    },
+    {
+      "mal_id": 31043,
+      "title": "Erased",
+      "story": "يعود شاب بالزمن 18 عاماً إلى طفولته لمنع سلسلة جرائم اختطاف وقتل.",
+      "episodes": [
+        { "epName": "الحلقة 1", "url": "https://google.com" }
+      ]
+    },
+    {
+      "mal_id": 33352,
+      "title": "Violet Evergarden",
+      "story": "جندية سابقة بلا مشاعر تعمل ككاتبة رسائل لتفهم معنى كلمات قائدها الأخيرة.",
+      "episodes": [
+        { "epName": "الحلقة 1", "url": "https://google.com" }
+      ]
+    },
+    {
+      "mal_id": 32281,
+      "title": "Your Name (Kimi no Na wa)",
+      "story": "فتى من طوكيو وفتاة من الريف يتبادلان الأجساد بشكل غامض ويحاولان الالتقاء عبر الزمن (ملاحظة : يرجي جعل ADM هو المتصفح الاساسي).",
+      "episodes": [
+        { "epName": "مشاهدة الفيلم", "url": "https://pixeldrain.com/u/mGxskFHP" }
+      ]
+    },
+    {
+      "mal_id": 28851,
+      "title": "A Silent Voice",
+      "story": "شاب متنمر سابق يحاول التكفير عن ذنبه وطلب السماح من فتاة صماء آذاها في الطفولة.",
+      "episodes": [
+        { "epName": "مشاهدة الفيلم", "url": "https://google.com" }
+      ]
+    },
+    {
+      "mal_id": 50265,
+      "title": "Spy x Family",
+      "story": "جاسوس سري يشكل عائلة مزيفة لإتمام مهمة، دون أن يعلم أن زوجته قاتلة وابنته تقرأ الأفكار.",
+      "episodes": [
+        { "epName": "الحلقة 1", "url": "https://google.com" }
+      ]
+    },
+    {
+      "mal_id": 37999,
+      "title": "Kaguya-sama: Love is War",
+      "story": "طالبان عبقريان في مجلس الطلبة يخوضان معارك نفسية ذكية لإجبار الآخر على الاعتراف بحبه.",
+      "episodes": [
+        { "epName": "الحلقة 1", "url": "https://google.com" }
+      ]
+    },
+    {
+      "mal_id": 52034,
+      "title": "Oshi no Ko",
+      "story": "طبيب ومعجبة يولدان من جديد كطفلين لنجمة بوب شهيرة ويكشفان الوجه المظلم لعالم الشهرة.",
+      "episodes": [
+        { "epName": "الحلقة 1", "url": "https://google.com" }
+      ]
+    },
+    {
+      "mal_id": 35507,
+      "title": "Classroom of the Elite",
+      "story": "في ثانوية نخبوية تعتمد على الجدارة، يخفي طالب غامض ذكاءه الخارق في أضعف فصل.",
+      "episodes": [
+        { "epName": "الحلقة 1", "url": "https://google.com" }
+      ]
+    },
+    {
+      "mal_id": 29803,
+      "title": "Overlord",
+      "story": "يعلق لاعب داخل لعبة تقمص أدوار بهيئة هيكل عظمي حاكم ويقرر استكشاف العالم الجديد.",
+      "episodes": [
+        { "epName": "الحلقة 1", "url": "https://google.com" }
+      ]
+    },
+    {
+      "mal_id": 42249,
+      "title": "Tokyo Revengers",
+      "story": "شاب يعود بالزمن 12 عاماً إلى أيام المدرسة لإنقاذ حبيبته السابقة من عصابة خطيرة.",
+      "episodes": [
+        { "epName": "الحلقة 1", "url": "https://google.com" }
+      ]
+    }
+  ]
 }
